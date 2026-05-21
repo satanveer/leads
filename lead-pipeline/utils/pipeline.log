@@ -1,0 +1,9 @@
+2026-05-17 08:10:46,646 | INFO | Database already exists at db/leads.db
+2026-05-17 08:10:46,693 | INFO | Total leads:      0
+2026-05-17 08:10:46,693 | INFO | Ready:            0
+2026-05-17 08:10:46,693 | INFO | Contacted:        0
+2026-05-17 08:10:46,693 | INFO | Closed Won:       0
+2026-05-17 08:10:46,693 | INFO | Closed Lost:      0
+2026-05-17 08:10:46,693 | INFO | Cities covered:   0
+2026-05-17 08:10:46,694 | INFO | Niches covered:   0
+2026-05-17 08:10:46,744 | INFO | No searches yet.
